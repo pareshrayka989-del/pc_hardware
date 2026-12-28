@@ -1,0 +1,15 @@
+SAARTHI KIRANA — DAY 3 STORAGE REPORT
+
+Billing PC: This computer
+Business: Saarthi Kirana (fictional three-branch kirana chain)
+
+DRIVES REPORTED BY WINDOWS
+
+1. Model: WD PC SN560 SDDPNQE-1T00-1006
+   Capacity: 953.9 GB (Windows-reported; marketed as approximately 1 TB)
+   Type: SSD
+   Interface: NVMe
+   Health status: Healthy
+
+Drive count shown by Get-PhysicalDisk: 1
+

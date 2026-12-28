@@ -1,0 +1,21 @@
+SAARTHI KIRANA — DAY 3 RAM REPORT
+
+Billing PC: This computer
+Business: Saarthi Kirana (fictional three-branch kirana chain)
+
+RAM MODULES (Windows-reported values)
+
+1. Size: 8 GB (Capacity: 8,589,934,592 bytes)
+   DDR generation: DDR4 (SMBIOSMemoryType 26)
+   Reported speed: 3200
+   Slot label: Bottom - Slot 1 (left)
+
+2. Size: 8 GB (Capacity: 8,589,934,592 bytes)
+   DDR generation: DDR4 (SMBIOSMemoryType 26)
+   Reported speed: 3200
+   Slot label: Bottom - Slot 2 (right)
+
+SLOTS USED / TOTAL
+2 / 2 (both slots occupied)
+
+

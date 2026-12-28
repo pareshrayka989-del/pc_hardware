@@ -1,0 +1,31 @@
+SAARTHI KIRANA — RAM PRESSURE PROOF
+
+Billing PC: This computer
+Business: Saarthi Kirana (fictional three-branch kirana chain)
+
+Installed RAM: 16 GB (two 8 GB DDR4 modules)
+
+Method: Windows Task Manager Memory percentage and PowerShell Get-Counter '\Memory\Available MBytes','\Memory\Pages/sec' -SampleInterval 2 -MaxSamples 5.
+
+IDLE READING
+
+Task Manager memory use: 65%
+
+Timestamp             Available MBytes   Pages/sec
+2026-12-12 20:50:12   5439               0
+2026-12-12 20:50:14   5450               10.0159
+2026-12-12 20:50:16   5441               0.4970
+2026-12-12 20:50:18   5443               51.4911
+2026-12-12 20:50:20   5444               0
+
+BROWSER TABS OPEN
+
+Task Manager memory use: 84% (above the 80% target)
+Timestamp             Available MBytes   Pages/sec
+2026-12-12 20:58:51   2743               48.1416
+2026-12-12 20:58:53   2742               195.8102
+2026-12-12 20:58:55   2782               0
+2026-12-12 20:58:57   2752               77.5946
+2026-12-12 20:58:59   2768               23.7404
+
+

@@ -1,0 +1,17 @@
+SAARTHI KIRANA — STORAGE SPEED PROOF
+
+Billing PC: This computer
+Business: Saarthi Kirana (fictional three-branch kirana chain)
+
+Drive tested: WD PC SN560 SDDPNQE-1T00-1006 (Windows-reported NVMe SSD)
+
+Test: Copied a 1 GB test file to a second file on the same drive using Windows PowerShell Copy-Item and Measure-Command.
+
+Test file size: 1,073,741,824 bytes (1 GB)
+
+Copy time: 1.38 seconds (rounded display)
+
+Calculation: 1024 MB / measured seconds
+
+Copy speed: 739.35 MB/s (calculated using the full-precision measured time)
+
