@@ -1,0 +1,30 @@
+PC baseline inventory
+Captured: 2026-12-16
+Source: the supplied day3_ram_report.txt and slot_usage_map.txt. CPU and GPU names were not present in those reports and could not be read in this session.
+
+RAM modules
+Command:
+Get-CimInstance Win32_PhysicalMemory
+Output (reported in day3_ram_report.txt):
+Module 1: 8 GB; DDR4 (SMBIOSMemoryType 26); 3200; Bottom - Slot 1 (left)
+Module 2: 8 GB; DDR4 (SMBIOSMemoryType 26); 3200; Bottom - Slot 2 (right)
+Slots used / total: 2 / 2
+
+Drives
+Command:
+Get-PnpDevice -Class DiskDrive
+Output (drive identified in slot_usage_map.txt):
+WD PC SN560 SDDPNQE-1T00-1006 (NVMe SSD; M.2 Slot 1 is used)
+Note: The supplied evidence does not list other drives.
+
+CPU name
+Command:
+Get-CimInstance Win32_Processor | Select-Object -ExpandProperty Name
+Output:
+Unavailable: the supplied reports do not contain the CPU name, and this session could not access the Windows CIM resource.
+
+GPU name
+Command:
+Get-CimInstance Win32_VideoController | Select-Object -ExpandProperty Name
+Output:
+Unavailable: the supplied reports do not contain the GPU name, and this session could not access the Windows CIM resource.

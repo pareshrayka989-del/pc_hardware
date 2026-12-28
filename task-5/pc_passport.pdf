@@ -1,0 +1,80 @@
+%PDF-1.4
+% Passport
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3939 >>
+stream
+BT /F2 21 Tf 0.070 0.190 0.280 rg 1 0 0 1 40.00 798.00 Tm (PC HARDWARE PASSPORT) Tj ET
+BT /F1 9 Tf 0.310 0.430 0.500 rg 1 0 0 1 40.00 780.00 Tm (Fictional college lab block  |  Evidence-based component summary) Tj ET
+2 w 0.090 0.490 0.520 RG 40.00 766.00 m 555.00 766.00 l S
+0.8 w 0.800 0.860 0.880 RG 0.960 0.980 0.980 rg 40.00 626.00 253.00 124.00 re B
+3 w 0.090 0.490 0.520 RG 41.50 748.00 m 291.50 748.00 l S
+BT /F2 11.5 Tf 0.080 0.310 0.360 rg 1 0 0 1 53.00 725.00 Tm (MOTHERBOARD) Tj ET
+BT /F2 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 703.00 Tm (Maker / model: HP 88D0) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 687.00 Tm (AMD laptop platform, mobile form factor) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 671.00 Tm (BIOS/UEFI F.34  |  30-03-2026 05:30) Tj ET
+BT /F1 8.4 Tf 0.360 0.460 0.510 rg 1 0 0 1 53.00 655.00 Tm (Source: day2_board_card.txt) Tj ET
+0.8 w 0.800 0.860 0.880 RG 0.960 0.980 0.980 rg 302.00 626.00 253.00 124.00 re B
+3 w 0.090 0.490 0.520 RG 303.50 748.00 m 553.50 748.00 l S
+BT /F2 11.5 Tf 0.080 0.310 0.360 rg 1 0 0 1 315.00 725.00 Tm (CPU) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 703.00 Tm (Not reported in supplied passport files.) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 687.00 Tm (Processor model not provided.) Tj ET
+0.8 w 0.800 0.860 0.880 RG 0.960 0.980 0.980 rg 40.00 490.00 253.00 124.00 re B
+3 w 0.090 0.490 0.520 RG 41.50 612.00 m 291.50 612.00 l S
+BT /F2 11.5 Tf 0.080 0.310 0.360 rg 1 0 0 1 53.00 589.00 Tm (RAM) Tj ET
+BT /F2 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 567.00 Tm (16 GB total  |  2 x 8 GB DDR4-3200) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 551.00 Tm (2 of 2 memory slots occupied) Tj ET
+BT /F1 8.4 Tf 0.360 0.460 0.510 rg 1 0 0 1 53.00 535.00 Tm (Source: day3_ram_report.txt) Tj ET
+0.8 w 0.800 0.860 0.880 RG 0.960 0.980 0.980 rg 302.00 490.00 253.00 124.00 re B
+3 w 0.090 0.490 0.520 RG 303.50 612.00 m 553.50 612.00 l S
+BT /F2 11.5 Tf 0.080 0.310 0.360 rg 1 0 0 1 315.00 589.00 Tm (STORAGE) Tj ET
+BT /F2 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 567.00 Tm (WD PC SN560 SDDPNQE-1T00-1006) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 551.00 Tm (NVMe SSD  |  M.2 Slot 1 used) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 535.00 Tm (Capacity not stated in slot map.) Tj ET
+BT /F1 8.4 Tf 0.360 0.460 0.510 rg 1 0 0 1 315.00 519.00 Tm (Source: slot_usage_map.txt) Tj ET
+0.8 w 0.800 0.860 0.880 RG 0.960 0.980 0.980 rg 40.00 354.00 253.00 124.00 re B
+3 w 0.090 0.490 0.520 RG 41.50 476.00 m 291.50 476.00 l S
+BT /F2 11.5 Tf 0.080 0.310 0.360 rg 1 0 0 1 53.00 453.00 Tm (GPU) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 431.00 Tm (Not reported in supplied passport files.) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 53.00 415.00 Tm (Graphics-controller model not provided.) Tj ET
+0.8 w 0.800 0.860 0.880 RG 0.960 0.980 0.980 rg 302.00 354.00 253.00 124.00 re B
+3 w 0.090 0.490 0.520 RG 303.50 476.00 m 553.50 476.00 l S
+BT /F2 11.5 Tf 0.080 0.310 0.360 rg 1 0 0 1 315.00 453.00 Tm (COOLING) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 431.00 Tm (Not reported in supplied passport files.) Tj ET
+BT /F1 9 Tf 0.100 0.190 0.260 rg 1 0 0 1 315.00 415.00 Tm (Cooling type and condition not provided.) Tj ET
+0.8 w 0.910 0.820 0.620 RG 1.000 0.970 0.910 rg 40.00 276.00 515.00 48.00 re B
+3 w 0.780 0.510 0.130 RG 42.00 278.00 m 42.00 322.00 l S
+BT /F2 9.5 Tf 0.400 0.270 0.080 rg 1 0 0 1 53.00 303.00 Tm (BOOT CHECK AFTER RAM RESEAT: PENDING VERIFICATION) Tj ET
+BT /F1 8.4 Tf 0.380 0.340 0.260 rg 1 0 0 1 53.00 287.00 Tm (Reseat and successful post-reseat boot were not confirmed in the supplied evidence.) Tj ET
+BT /F1 8 Tf 0.390 0.480 0.530 rg 1 0 0 1 40.00 256.00 Tm (Evidence: day2_board_card.txt, slot_usage_map.txt, and day3_ram_report.txt) Tj ET
+BT /F1 8 Tf 0.390 0.480 0.530 rg 1 0 0 1 40.00 242.00 Tm (Values marked not reported are intentionally left unfilled rather than guessed.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000020 00000 n 
+0000000069 00000 n 
+0000000126 00000 n 
+0000000268 00000 n 
+0000000338 00000 n 
+0000000413 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4404
+%%EOF
