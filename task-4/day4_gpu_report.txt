@@ -1,0 +1,13 @@
+Surat textile studio: Narmada Weave Design Studio
+
+GPU 1
+Name: AMD Radeon(TM) Graphics
+Type: Integrated
+Dedicated video memory (VRAM): 495 MB
+Shared memory: 7,846 MB
+Driver version: 31.0.12044.3
+Driver date: 25 October 2022
+
+Display 1
+Resolution: 1920 x 1080
+Refresh rate: 60 Hz
